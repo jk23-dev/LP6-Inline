@@ -74,33 +74,33 @@
       <form action="#" method="post" style="border: 2px solid #ccccff; border-radius: 4px; padding: 1.5rem;">
 
         <div>
-          <label for="full-name" style="background-color:#ccccff;">Full Name</label><br>
+          <label for="full-name" style="background-color:#ccccff; color:#000000">Full Name</label><br>
           <input type="text" id="full-name" name="full-name" placeholder="Jane Doe" required>
         </div>
 
         <div>
-          <label for="email">Email Address</label><br>
+          <label for="email" style="background-color:#ccccff; color:#000000">Email Address</label><br>
           <input type="email" id="email" name="email" placeholder="jane@example.com" required>
         </div>
 
         <div>
-          <label for="phone">Phone Number</label><br>
+          <label for="phone" style="background-color:#ccccff; color:#000000">Phone Number</label><br>
           <input type="tel" id="phone" name="phone" placeholder="555-123-4567">
         </div>
 
         <div>
-          <label for="guest-count">Number of Guests</label><br>
+          <label for="guest-count" style="background-color:#ccccff; color:#000000">Number of Guests</label><br>
           <input type="number" id="guest-count" name="guest-count" min="1" max="10" value="1">
         </div>
 
         <div>
-          <label for="attend-date">Preferred Attendance Date</label><br>
+          <label for="attend-date" style="background-color:#ccccff; color:#000000">Preferred Attendance Date</label><br>
           <input type="date" id="attend-date" name="attend-date" required>
         </div>
 
         <!-- fieldset + legend groups related radio buttons under one accessible name -->
         <fieldset>
-          <legend>Ticket Type</legend>
+          <legend style="background-color:#ccccff; color:#000000">Ticket Type</legend>
           <input type="radio" id="ticket-single" name="ticket-type" value="single-day" required>
           <label for="ticket-single">Single Day Pass</label><br>
           <input type="radio" id="ticket-weekend" name="ticket-type" value="weekend">
@@ -111,7 +111,7 @@
 
         <!-- optgroup organizes long option lists into labeled categories -->
         <div>
-          <label for="region">Where Are You Traveling From?</label><br>
+          <label for="region" style="background-color:#ccccff; color:#000000">Where Are You Traveling From?</label><br>
           <select id="region" name="region">
             <optgroup label="Wisconsin">
               <option value="madison">Madison Area</option>
@@ -130,7 +130,7 @@
 
         <!-- Same fieldset + legend pattern used again for a checkbox group -->
         <fieldset>
-          <legend>Interests</legend>
+          <legend style="background-color:#ccccff; color:#000000">Interests</legend>
           <input type="checkbox" id="interest-tasting" name="interests" value="tasting">
           <label for="interest-tasting">Guided Tastings</label><br>
           <input type="checkbox" id="interest-demo" name="interests" value="demo">
@@ -140,7 +140,7 @@
         </fieldset>
 
         <div>
-          <label for="notes">Dietary Restrictions or Special Requests</label><br>
+          <label for="notes" style="background-color:#ccccff; color:#000000">Dietary Restrictions or Special Requests</label><br>
           <textarea id="notes" name="notes" rows="4"
             placeholder="Let us know about any allergies or accommodations you need."></textarea>
         </div>
